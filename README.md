@@ -61,11 +61,7 @@ It implements a **Point of Sale (POS) Management System** for a restaurant, desi
 ---
 
 ## 🏗️ How to Run  
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/your-username/PointOfSaleSystem.git
-   cd PointOfSaleSystem
-   ```
+1. Clone the repository
 2. Open the project in your IDE (e.g., Visual Studio, Eclipse, Code::Blocks).  
 3. Build and run the application.  
 
